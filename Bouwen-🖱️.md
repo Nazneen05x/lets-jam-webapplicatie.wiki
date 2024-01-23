@@ -31,7 +31,7 @@ Ik heb in mijn routes map een nieuwe map (artikelen) aangemaakt. In die map
 
 Bibliothekek geïmporteerd vanuit gql en hygraph module
 
-### let query = gql`
+### let query = gql
 
 Gegevens opvragen (data).
 
