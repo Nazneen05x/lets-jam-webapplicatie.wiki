@@ -104,6 +104,25 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
 </section>
 ```
 ## Responsive - media queries - grid
+
+## Grid & media query
+
+```css
+  @media screen and (min-width: 1280px) {
+    section{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2em;
+      grid-auto-columns: auto;
+      align-items: center;
+      justify-items: center;
+      padding-left: 7em;
+      padding-right: 7em;
+      margin-top: -4em;
+    }
+```
+
+## Hele code
 ```css
   @media screen and (min-width: 760px) {
     section{
