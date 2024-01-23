@@ -93,3 +93,4 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
   {/each}
 </section>
 ```
+## Responsive
