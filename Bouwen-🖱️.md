@@ -23,7 +23,7 @@ De derde en laatste stap is het aanmaken van de API in de API playground. In API
 ***
 
 
-## Data fetchen:
+## Data fetchen
 
 ###  +page.server.js
 
