@@ -56,3 +56,28 @@ export async function load() {
 }
 ```
 
+```js
+<script>
+  import BlogButton from "./blogButton.svelte";
+  export let data;
+</script>
+```
+
+```html
+{#each data.introTeksts as intro}
+  <h1 class="introtitel">{intro.title}</h1>
+  <p class="introtext">{intro.description.text}</p>
+{/each}
+
+
+<section>
+  {#each data.artikelenHomepages as artikelenHomepages}
+    <article>
+      <img src={artikelenHomepages.img.url} alt="" />
+      <h1>{artikelenHomepages.title}</h1>
+      <p>{artikelenHomepages.description}</p>
+      <BlogButton />
+    </article>
+  {/each}
+</section>
+```
