@@ -25,7 +25,7 @@ De derde en laatste stap is het aanmaken van de API in de API playground. In API
 
 ## Data fetchen:
 
-### Routes - +page.server.js
+###  +page.server.js
 
 ```js
 import { gql } from "graphql-request";
@@ -55,7 +55,7 @@ export async function load() {
   return await hygraph.request(query);
 }
 ```
-
+### blogBorder.svelte
 ```js
 <script>
   import BlogButton from "./blogButton.svelte";
