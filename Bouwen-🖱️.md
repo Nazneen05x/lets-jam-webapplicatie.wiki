@@ -65,6 +65,9 @@ export async function load() {
 }
 ```
 ### blogBorder.svelte
+In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik een img, h1 en p informatie ophalen (fetechen), dit doe ik door middel van een each. Ik gebruik van die curly haakjes om een specifieke data op te halen voor een element.
+
+
 ```js
 <script>
   import BlogButton from "./blogButton.svelte";
