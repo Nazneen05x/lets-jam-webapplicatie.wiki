@@ -9,8 +9,10 @@ Tijdens deze sprint heb ik voor het eerst gewerkt met Hygraph, ik heb data opgeh
 
 ### Models:
 
-De eerste stap die ik heb gezet is een nieuwe model aanmaken voor mijn pagina. Daarna heb ik in de model aangegeven welke content ik graag wil weergeven op de pagina. 
+De eerste stap die ik heb gezet is een nieuwe model aanmaken in schema voor mijn pagina. Daarna heb ik in de model aangegeven welke content ik graag wil weergeven op de pagina. 
 
 ### Content:
+
+De tweede stap is de content aanvullen met de content die weergeven moet worden op de pagina.
 
 ### API playground:
