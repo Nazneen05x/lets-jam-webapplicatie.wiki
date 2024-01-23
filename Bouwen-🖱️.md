@@ -27,11 +27,11 @@ De derde en laatste stap is het aanmaken van de API in de API playground. In API
 
 ### Routes - +page.server.js
 
-
+```js
 import { gql } from "graphql-request";
 import { hygraph } from "$lib/utils/hygraph.js";
 
-```js
+
 export async function load() {
   let query = gql`
       query Assets {
