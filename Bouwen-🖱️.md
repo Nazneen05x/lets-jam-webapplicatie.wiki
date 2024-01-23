@@ -19,4 +19,8 @@ De tweede stap is de content aanvullen met de content die weergeven moet worden 
 
 De derde en laatste stap is het aanmaken van de API in de API playground. In API playground geef je aan welke content (data) moet weergeven voor op je pagina. 
 
+
+***
+
+
 ### Data fetchen:
