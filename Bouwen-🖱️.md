@@ -7,26 +7,18 @@ Ik ben sinds Sprint 16 bezig met het bouwen van de artikelen homepagina. Deze sp
 
 Tijdens deze sprint heb ik voor het eerst gewerkt met Hygraph, ik heb data opgehaald en aangemaakt in Hygraph.
 
-### Models:
 
-De eerste stap die ik heb gezet is een nieuwe model aanmaken in schema voor mijn pagina. Daarna heb ik in de model aangegeven welke content ik graag wil weergeven op de pagina. 
+| <img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 51 08" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/863c8694-1a35-498a-b11e-c0d9c2107329"> |
+|:-:|
+| De eerste stap die ik heb gezet is een nieuwe model aanmaken in schema voor mijn pagina. Daarna heb ik in de model aangegeven welke content ik graag wil weergeven op de pagina.|
 
-<img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 51 08" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/863c8694-1a35-498a-b11e-c0d9c2107329">
+| <img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 51 28" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/2823a513-c898-4f59-8ab1-71646427535d"> |
+|:-:|
+| De tweede stap is de content aanvullen met de content die weergeven moet worden op de pagina.|
 
-
-### Content:
-
-De tweede stap is de content aanvullen met de content die weergeven moet worden op de pagina.
-
-<img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 51 28" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/2823a513-c898-4f59-8ab1-71646427535d">
-
-
-
-### API playground:
-
-De derde en laatste stap is het aanmaken van de API in de API playground. In API playground geef je aan welke content (data) moet weergeven voor op je pagina. 
-
-<img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 54 34" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/e5d23266-503b-4d91-8b29-255873059fe3">
+| <img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 54 34" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/e5d23266-503b-4d91-8b29-255873059fe3">|
+|:-:|
+| De derde en laatste stap is het aanmaken van de API in de API playground. In API playground geef je aan welke content (data) moet weergeven voor op je pagina. |
 
 
 
