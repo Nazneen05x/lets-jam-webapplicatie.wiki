@@ -27,6 +27,10 @@ De derde en laatste stap is het aanmaken van de API in de API playground. In API
 Ik heb in mijn routes map een nieuwe map (artikelen) aangemaakt. In die map
  heb ik een +page.server.js file aangemaakt, in die file heb ik de de API geïmplementeerd die ik in de API Playground heb gemaakt.
 
+### Import:
+
+Bibliothekek geïmporteerd vanuit gql en hygraph module
+
 
 ```js
 import { gql } from "graphql-request";
