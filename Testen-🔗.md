@@ -20,3 +20,8 @@
 	<title>Artikelen</title>
 </head>
 ```
+
+### Overige
+<img width="500" alt="Scherm­afbeelding 2024-01-23 om 21 11 27" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/9240a0a4-874c-4ab2-812b-e2beb4a5a93b">
+
+
