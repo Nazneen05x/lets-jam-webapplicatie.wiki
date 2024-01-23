@@ -14,4 +14,9 @@
 <img width="500" alt="Scherm­afbeelding 2024-01-23 om 21 11 11" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/b456cf99-235a-47ee-aeac-d1891a306996">
 
 ### Titel
-
+```html
+	<link rel="stylesheet" href="https://use.typekit.net/kdb0mcl.css" />
+	<!-- yrsa font -->
+	<title>Artikelen</title>
+</head>
+```
