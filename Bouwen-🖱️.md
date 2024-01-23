@@ -94,3 +94,56 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
 </section>
 ```
 ## Responsive
+```css
+  @media screen and (min-width: 760px) {
+    section{
+    }
+
+    .introtitel {
+ 
+    }
+
+    .introtext {
+
+    }
+  }
+
+
+  @media screen and (min-width: 600px) {
+    .introtitel {
+ 
+    }
+
+    .introtext {
+
+    }
+  }
+
+
+  @media screen and (min-width: 1280px) {
+    section{
+    }
+
+    .introtitel {
+ 
+    }
+
+    .introtext {
+
+    }
+  }
+
+
+  @media screen and (min-width: 2280px) {
+    section{
+    }
+
+    .introtitel {
+ 
+    }
+
+    .introtext {
+
+    }
+  }
+```
