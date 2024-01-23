@@ -97,6 +97,15 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
 ```css
   @media screen and (min-width: 760px) {
     section{
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      justify-items: center;
+      justify-content: center;
+      padding-bottom: 1em;
+      max-width: fit-content;
+      margin: auto;
+
     }
 
     .introtitel {
@@ -122,6 +131,15 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
 
   @media screen and (min-width: 1280px) {
     section{
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 2em;
+      grid-auto-columns: auto;
+      align-items: center;
+      justify-items: center;
+      padding-left: 7em;
+      padding-right: 7em;
+      margin-top: -4em;
     }
 
     .introtitel {
