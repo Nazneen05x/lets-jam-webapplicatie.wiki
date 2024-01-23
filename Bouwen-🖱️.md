@@ -123,6 +123,9 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
 ```
 
 ## Hele code
+
+Ik heb verschillende media queries  aangemaakt voor grote schermen (desktop), normale desktop en voor tablet.
+
 ```css
   @media screen and (min-width: 760px) {
     section{
