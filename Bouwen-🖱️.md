@@ -16,3 +16,5 @@ De eerste stap die ik heb gezet is een nieuwe model aanmaken in schema voor mijn
 De tweede stap is de content aanvullen met de content die weergeven moet worden op de pagina.
 
 ### API playground:
+
+De derde en laatste stap is het aanmaken van de API in de API playground. In API playground geef je aan welke content (data) moet weergeven voor op je pagina. 
