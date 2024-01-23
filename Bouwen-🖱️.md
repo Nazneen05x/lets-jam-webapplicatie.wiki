@@ -9,7 +9,7 @@ Tijdens deze sprint heb ik voor het eerst gewerkt met Hygraph, ik heb data opgeh
 
 ### Models:
 
-
+De eerste stap die ik heb gezet is een nieuwe modal aanmaken voor mijn pagina. Daarna heb ik in de modal aangegeven welke content ik graag wil weergeven op de pagina. 
 
 ### Content:
 
