@@ -104,6 +104,7 @@ In mijn blogBorder component heb ik mijn data opgehaald. Voor elke border wil ik
 </section>
 ```
 ## Responsive - media queries - grid
+Tijdens deze sprint ben ik begonnen met het bouwen van mobile first, omdat het bouwen van desktop first naar mobile niet goed ging. Ik heb eerst met flexbox gewerkt, maar dat ging niet zo goed op grote schermen, dus heb ik als feedback gekregen om grid te gebruiken.  Ik vond grid altijd moeilijk om mee te werken, maar het is uiteindelijk gelukt om te implementeren in mijn code. 
 
 ## Grid & media query
 
