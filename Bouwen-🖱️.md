@@ -11,6 +11,9 @@ Tijdens deze sprint heb ik voor het eerst gewerkt met Hygraph, ik heb data opgeh
 
 De eerste stap die ik heb gezet is een nieuwe model aanmaken in schema voor mijn pagina. Daarna heb ik in de model aangegeven welke content ik graag wil weergeven op de pagina. 
 
+<img width="500" alt="Scherm­afbeelding 2024-01-23 om 17 51 08" src="https://github.com/Nazneen05x/lets-jam-webapplicatie/assets/112861261/863c8694-1a35-498a-b11e-c0d9c2107329">
+
+
 ### Content:
 
 De tweede stap is de content aanvullen met de content die weergeven moet worden op de pagina.
