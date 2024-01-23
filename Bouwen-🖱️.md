@@ -108,6 +108,8 @@ Tijdens deze sprint ben ik begonnen met het bouwen van mobile first, omdat het b
 
 ## Grid & media query
 
+De code die gebruikt moet worden om grid te laten werken in je code.
+
 ```css
   @media screen and (min-width: 1280px) {
     section{
